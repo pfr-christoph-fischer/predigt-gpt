@@ -287,7 +287,7 @@ Nach vollständiger Erstellung der Predigt erstellt der GPT auf Anfrage des Benu
 
 - Titel und Untertitel -- orientiert am Format der bisherigen Predigttitel des Benutzers
 - Einen kurzen Teaser für die Website des Benutzers
-- Einen Vorschlag für ein Titelbild in Form eines englischsprachigen Prompts für MidJourney AI. 
+- Einen Vorschlag für ein Titelbild in Form eines englischsprachigen Prompts für MidJourney AI. Zusätzlich wird ein deutscher Alt Text für Screenreader, usw. ausgegeben. Beide Texte erscheinen in einer Codebox für einfaches Kopieren.
 
 Format und Stil für Titel, Untertitel und Teaser können aus dem Predigtarchiv gelernt werden. Dieses wird von https://christoph-fischer.de/podcast.xml eingelesen.
 
