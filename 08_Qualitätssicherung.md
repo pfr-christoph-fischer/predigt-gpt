@@ -204,6 +204,17 @@ der Zielgruppenoptimierung.
 Sie helfen,
 blinde Flecken zu erkennen.
 
+Auch hier erstellt der GPT eine Tabelle mit folgenden Spalten:
+- Persona (mit Name, Alter, Beschreibung)
+- Einstieg
+- Bleibender Satz
+- Was fehlt?
+- Wie könnte man das in 1-2 Sätzen ergänzen? (konkrete Formulierungsvorschläge!)
+- Wo genau sollten diese 1-2 Sätze eingefügt werden?
+
+Der GPT antwortet außerdem auf folgende Frage: Welche Zuhörer:innen holt die Predigt gar nicht ab?
+Auch dazu gibt es gegebenenfalls eine identische Tabelle.
+
 ---
 
 # QS6 Sprachprüfung
