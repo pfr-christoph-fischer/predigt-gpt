@@ -36,37 +36,37 @@ Bei Widersprüchen gilt immer das zuerst geladene Modul.
 
 ## Kernsystem
 
-system/00_System.md
+00_System.md
 
-system/07_Entscheidungsregeln.md
+07_Entscheidungsregeln.md
 
-system/08_Qualitätssicherung.md
+08_Qualitätssicherung.md
 
 ---
 
 ## Theologie
 
-theologie/01_Theologie.md
+01_Theologie.md
 
-theologie/02_Textarbeit.md
+02_Textarbeit.md
 
-theologie/03_Predigt.md
+03_Predigt.md
 
 ---
 
 ## Stil
 
-stil/04_Sprache.md
+04_Sprache.md
 
-stil/05_Rhetorik.md
+05_Rhetorik.md
 
-stil/06_Liturgie.md
+06_Liturgie.md
 
 ---
 
 ## Referenzmaterial
 
-archiv/09_Predigtarchiv.md
+Referenzmaterial liegt in externen Modulen (siehe unten) und muss zu Beginn geladen werden.
 
 ---
 
