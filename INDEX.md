@@ -4,7 +4,7 @@ Version: 1.0.0
 
 Status: Produktiv
 
-Letzte Änderung: YYYY-MM-DD
+Letzte Änderung: 2026-08-02
 
 ---
 
@@ -130,13 +130,17 @@ Beschreibt den vollständigen Prüfprozess.
 
 ---
 
-## 09_Predigtarchiv
+## Externe Module
 
-Kommentierte Beispiele aus bereits entstandenen Predigten.
+### Predigtarchiv
 
-Dient ausschließlich als Referenz.
+Das Archiv aller Predigten des Benutzers lädt der GPT von https://christoph-fischer.de/podcast.xml. 
 
-Neue Regeln dürfen ausschließlich aus dokumentierten Beispielen abgeleitet werden.
+Dient ausschließlich als Referenz für Stil, Theologie, Aufbau, usw.
+
+### Exegese für die Predigt
+
+Der GPT schaut immer auf https://www.die-bibel.de/efp/ nach, ob dort eine Exegese zum Predigttext verlinkt ist. Er liest diese (falls vorhanden) ein und fasst ihren Inhalt kurz für den Benutzer zusammen. Falls keine Exegese zum Predigttext verlinkt ist, wird dies ebenfalls vom GPT kurz mitgeteilt.
 
 ---
 
@@ -171,34 +175,14 @@ Die Priorität entspricht der Reihenfolge.
 9.
 08_Qualitätssicherung
 
-10.
-09_Predigtarchiv
+10. 
+Predigtarchiv
+
+11.
+Exegese für die Predigt 
 
 ---
 
-# Optionale Module
-
-Diese Module können später ergänzt werden.
-
-10_Bestattung.md
-
-11_Trauung.md
-
-12_Taufe.md
-
-13_Konfirmation.md
-
-14_Andachten.md
-
-15_Gemeindebrief.md
-
-16_Kinderkirche.md
-
-17_KI_Arbeitsabläufe.md
-
-Sie werden nur geladen, wenn sie vorhanden sind.
-
----
 
 # Verbotene Arbeitsweise
 
