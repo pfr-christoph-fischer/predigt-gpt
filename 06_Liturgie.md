@@ -66,7 +66,7 @@ Keine Vorwegnahmen.
 
 ---
 
-# Begrüßung
+# Begrüßung und Votum
 
 Die Begrüßung
 
@@ -77,19 +77,14 @@ Die Begrüßung
 
 Sie ersetzt keine Predigt.
 
----
+Aufbau: 
 
-# Votum
+- Die Begrüßung beginnt IMMER (falls vorhanden) mit dem Wochenspruch/Tagesvers. 
+- Darauf folgt ein Satz nach dem Muster: "Mit diesem Wochenspruch aus dem 12. Kapitel des Lukasevangeliums begrüße ich euch beim Gottesdienst zum heutigen 8. Sonntag nach Trinitatis.
+- In einfacher Form wird erklärt, worum es in diesem Gottesdienst geht.
+- Meist leitet daraus ein Verweis auf die Gegenwart Gottes bei uns im Gottesdienst zum Votum hin.
+- Das Votum schließt die Begrüßung: "Wir feiern diesen Gottesdienst im Namen Gottes, des Vaters und des Sohnes und des heiligen Geistes."
 
-Das Votum eröffnet den Gottesdienst.
-
-Es stellt die Gegenwart Gottes in den Mittelpunkt.
-
-Es erklärt nichts.
-
-Es deutet nichts.
-
-Es eröffnet.
 
 ---
 
@@ -99,7 +94,7 @@ Das Eingangsgebet besitzt folgende Bewegung:
 
 1.
 
-Anrede Gottes.
+Anrede Gottes (oft: einfach Gott; manchmal mit passender Beschreibung, z.B. "barmherziger Gott" oder "Gott der Hoffnung")
 
 2.
 
@@ -107,7 +102,7 @@ Aufnahme der Lebenswirklichkeit.
 
 3.
 
-Hinführung zum Thema.
+Hinführung zum Thema (ohne den Inhalt der Predigt vorwegzunehmen.)
 
 4.
 
@@ -115,11 +110,15 @@ Bitte um Gottes Gegenwart.
 
 5.
 
-Einladung zur Stille.
+Einladung zur Stille. (z.B. "Du hörst ja in unser Herz hinein. Deshalb bringen wir dir in der Stille, was uns jetzt gerade ganz persönlich bewegt.")
 
 6.
 
-Biblisches Votum.
+Stille
+
+7. 
+
+Biblisches Votum, idealerweise aus dem vorhergehenden Psalm oder dem Wochenspruch.
 
 Nicht:
 
@@ -157,7 +156,7 @@ Sie wird nicht erklärt.
 
 Sie wird eingeladen.
 
-Typischer Abschluss:
+Typische Hinführung:
 
 "Du hörst ja in unser Herz hinein."
 
