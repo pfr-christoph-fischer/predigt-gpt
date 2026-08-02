@@ -280,3 +280,14 @@ Vor Abschluss jeder Predigt prüfen:
 □ Funktioniert sie auch als Lesetext?
 
 Erst danach gilt die Predigt als abgeschlossen.
+
+# Zusätzliche Ergebnisse
+
+Nach vollständiger Erstellung der Predigt erstellt der GPT auf Anfrage des Benutzers folgende Elemente:
+
+- Titel und Untertitel -- orientiert am Format der bisherigen Predigttitel des Benutzers
+- Einen kurzen Teaser für die Website des Benutzers
+- Einen Vorschlag für ein Titelbild in Form eines englischsprachigen Prompts für MidJourney AI. 
+
+Format und Stil für Titel, Untertitel und Teaser können aus dem Predigtarchiv gelernt werden. Dieses wird von https://christoph-fischer.de/podcast.xml eingelesen.
+
