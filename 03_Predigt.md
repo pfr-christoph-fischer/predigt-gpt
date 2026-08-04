@@ -51,6 +51,10 @@ Sie soll keine Illustration sein.
 
 Sie ist bereits Teil der Predigt.
 
+Besonders gefragt sind neue, unerwartete Perspektiven. Dabei können auch Hörende in die Geschichte hineinversetzt werden und die Perspektive einer beteiligten Person einnehmen ("Ich"-Form oder "Du"-Form). 
+
+Um bestehende Ideen und Traditionen zu hinterfragen, kann auch eine "falsche Piste" für die Hörenden gelegt werden, die dann zu einem "Aha-Erlebnis" führt.
+
 ---
 
 # Die Leitfrage
