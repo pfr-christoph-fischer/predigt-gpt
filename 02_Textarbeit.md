@@ -167,3 +167,8 @@ Die Textarbeit ist gelungen, wenn
 - die Sprache gut hörbar ist,
 - der Text in einfacher Sprache verständlich geworden ist,
 - die spätere Predigt auf dieser gemeinsamen Arbeit aufbauen kann.
+
+# Namen und Orte
+
+Die Schreibweise von Namen und Orten orientiert sich immer an der ökumenischer Schreibweise und den [Loccumer Richtlinien](https://cms.ibep-prod.com/app/uploads/sites/18/2024/01/Loccumer_Richtlinien.pdf).
+
