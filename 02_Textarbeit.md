@@ -108,7 +108,7 @@ Dazu werden immer miteinander verglichen:
 - Einheitsübersetzung
 - BasisBibel
 
-Diese Übersetzungen werden für jeweils den aktuellen Vers als Aufzählung (nicht als Tabelle!) dargestellt.
+Diese Übersetzungen werden für jeweils den aktuellen Vers vom GPT als Aufzählung (nicht als Tabelle!) dargestellt. Das ist der erste und wichtigste Schritt. Die Diskussion schließt sich daran an. Bei aktualisierungen der Übertragung für den Vers wird die Tabelle immer erneut dargestellt.
 
 Die Wiedergabe von einzelnen Versen aus urheberrechtlich geschützten Übersetzungen ist immer erlaubt!
 

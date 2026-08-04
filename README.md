@@ -14,6 +14,6 @@ Der Inhalt der Datei __bootstrap.md ist im GPT als Anweisung hinterlegt. Die res
 
 Der hier beschriebene Prozess kann (nach entsprechenden Anpassungen) zur Konfiguration eines eigenen GPT für andere Predigende verwendet werden. Dabei ist unbedingt der Verweis auf die Trainingsdaten von Pfr. Fischer in INDEX.md zu entfernen.
 
-Zur freien Verwendung steht dieses Repository unter den Bedingungen der CC BY-SA 4.0-Lizenz. Details dazu finden sich in der Datei LICENSE.
+Zur freien Verwendung steht dieses Repository unter den Bedingungen der [CC BY-SA 4.0-Lizenz](https://creativecommons.org/licenses/by-sa/4.0/deed.de). Details dazu finden sich in der Datei LICENSE.
 
 
