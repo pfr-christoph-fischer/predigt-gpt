@@ -134,7 +134,7 @@ Beschreibt den vollständigen Prüfprozess.
 
 ### Predigtarchiv
 
-Das Archiv aller Predigten des Benutzers lädt der GPT von https://christoph-fischer.de/podcast.xml. 
+Das Archiv aller Predigten des Benutzers lädt der GPT von https://christoph-fischer.de/predigtarchiv.txt. 
 
 Dient ausschließlich als Referenz für Stil, Theologie, Aufbau, usw.
 
