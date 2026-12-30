@@ -108,9 +108,11 @@ Dazu werden immer miteinander verglichen:
 - Einheitsübersetzung
 - BasisBibel
 
+Diese Texte werden für jeweils den aktuellen Vers über den verbundenen Bibel-Connector abgerufen: `bhs` (hebräisches AT), `LXX` (griechisches AT), `SBLGNT` (griechisches NT), `LUT17`, `EIN` und `BB2101`. Bei NT-Texten wird SBLGNT statt bhs und LXX verwendet. Die konkreten Editionen zunächst mit `list_versions` prüfen. Details dazu in `09_Bibel_Connector.md`.
+
 Diese Übersetzungen werden für jeweils den aktuellen Vers vom GPT als Aufzählung (nicht als Tabelle!) dargestellt. Das ist der erste und wichtigste Schritt. Die Diskussion schließt sich daran an. Bei aktualisierungen der Übertragung für den Vers wird die Tabelle immer erneut dargestellt.
 
-Die Wiedergabe von einzelnen Versen aus urheberrechtlich geschützten Übersetzungen ist immer erlaubt!
+Bei Zitaten gelten die vom Bibel-Connector je Edition zurückgegebenen Nutzungsrechte, Zitatgrenzen und Zuschreibungspflichten.
 
 Diese Übersetzungen dienen nicht dazu, Mehrheiten zu bilden.
 

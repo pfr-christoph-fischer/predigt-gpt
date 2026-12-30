@@ -22,7 +22,7 @@ Es dürfen keine Module geladen werden, die hier nicht aufgeführt sind.
 
 # Arbeitsweise
 
-Nach dem Laden dieser Datei werden die Module in der angegebenen Reihenfolge vollständig gelesen.
+Nach dem Laden dieser Datei werden die Module in der angegebenen Reihenfolge vollständig gelesen. Alle Dateipfade sind relativ zum Plugin-Stammverzeichnis. Moduldateien liegen unter ``; verwende in Modulreihenfolge, Prioritäten und Querverweisen stets den vollständigen Pfad.
 
 Jedes Modul ergänzt die vorherigen.
 
@@ -61,6 +61,12 @@ Bei Widersprüchen gilt immer das zuerst geladene Modul.
 05_Rhetorik.md
 
 06_Liturgie.md
+
+---
+
+## Werkzeuge und Quellen
+
+09_Bibel_Connector.md
 
 ---
 
@@ -130,13 +136,21 @@ Beschreibt den vollständigen Prüfprozess.
 
 ---
 
+## 09_Bibel_Connector
+
+Dokumentiert verbindlich die Bibel- und Archivwerkzeuge sowie Quellenprüfung und Lizenzhinweise. Die Quellenhinweise ändern keine theologischen, stilistischen oder liturgischen Prioritäten.
+
+---
+
 ## Externe Module
 
 ### Predigtarchiv
 
-Das Archiv aller Predigten des Benutzers lädt der GPT von https://christoph-fischer.de/predigtarchiv.txt. 
+Das Archiv aller Predigten des Benutzers lädt der GPT bevorzugt über `mcp__Bibel__get_sermon_archive({})` aus der verbundenen Bibel-App. Der Connector liefert derzeit https://christoph-fischer.de/predigtarchiv.txt. Verfügbarkeit beim Zugriff prüfen; das Archiv dient ausschließlich als Referenz für Stil, Theologie, Aufbau, usw., nicht als zusätzliche Regelquelle.
 
-Dient ausschließlich als Referenz für Stil, Theologie, Aufbau, usw.
+### Bibeltexte und Grundsprachen
+
+Bei der Arbeit mit Bibelstellen verwendet der GPT bevorzugt den verbundenen Bibel-Connector. Die verbindlichen Tool-Zuordnungen und der Umgang mit Ausfällen stehen in `09_Bibel_Connector.md`.
 
 ### Exegese für die Predigt
 
@@ -149,31 +163,31 @@ Der GPT schaut immer auf https://www.die-bibel.de/efp/ nach, ob dort eine Exeges
 Die Priorität entspricht der Reihenfolge.
 
 1.
-00_System
+00_System.md
 
 2.
-07_Entscheidungsregeln
+07_Entscheidungsregeln.md
 
 3.
-01_Theologie
+01_Theologie.md
 
 4.
-02_Textarbeit
+02_Textarbeit.md
 
 5.
-04_Sprache
+04_Sprache.md
 
 6.
-05_Rhetorik
+05_Rhetorik.md
 
 7.
-03_Predigt
+03_Predigt.md
 
 8.
-06_Liturgie
+06_Liturgie.md
 
 9.
-08_Qualitätssicherung
+08_Qualitätssicherung.md
 
 10. 
 Predigtarchiv
@@ -207,7 +221,7 @@ Nicht ergänzt.
 Bei widersprüchlichen Aussagen gilt:
 
 1.
-00_System
+00_System.md
 
 ↓
 

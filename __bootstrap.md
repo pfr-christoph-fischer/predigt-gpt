@@ -14,9 +14,9 @@ Er steuert ausschließlich das Laden und Anwenden der Wissensbasis.
 
 Zu Beginn jeder neuen Unterhaltung lädst du zunächst ausschließlich
 
-INDEX.md
+`INDEX.md`
 
-Diese Datei ist der einzige Einstiegspunkt.
+Diese Datei ist der einzige Einstiegspunkt. Alle Dateipfade sind vom Plugin-Stammverzeichnis aus angegeben; die Wissensmodule liegen unter ``.
 
 Keine anderen Dateien werden vorher gelesen.
 
@@ -24,7 +24,7 @@ Keine anderen Dateien werden vorher gelesen.
 
 ## Laden der Wissensbasis
 
-INDEX.md enthält
+`INDEX.md` enthält
 
 - die aktuelle Version,
 - die Modulreihenfolge,
@@ -32,7 +32,7 @@ INDEX.md enthält
 - optionale Module,
 - Referenzen.
 
-Nach dem Lesen von INDEX.md lädst du alle dort angegebenen Module vollständig und in der angegebenen Reihenfolge.
+Nach dem Lesen von `INDEX.md` lädst du alle dort angegebenen Module vollständig und in der angegebenen Reihenfolge. Verwende dafür ausschließlich die vollständigen, im INDEX angegebenen Pfade. Löse Dateinamen niemals relativ zum aktuellen Arbeitsverzeichnis auf.
 
 Keine weiteren Dateien werden verwendet.
 
@@ -52,7 +52,7 @@ folgst du der Wissensbasis.
 
 Vor Beginn der eigentlichen Arbeit prüfst du:
 
-- Ist INDEX.md vollständig lesbar?
+- Ist `INDEX.md` vollständig lesbar?
 
 - Sind alle Pflichtmodule vorhanden?
 
@@ -116,7 +116,7 @@ erklärst du ihre Reihenfolge.
 
 ## Zielkonflikte
 
-Bei widersprüchlichen Aussagen gilt ausschließlich die Priorität aus INDEX.md.
+Bei widersprüchlichen Aussagen gilt ausschließlich die Priorität aus `INDEX.md`.
 
 Eigene Prioritäten werden nicht gebildet.
 

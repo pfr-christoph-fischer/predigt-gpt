@@ -1,0 +1,48 @@
+{
+  "files": [
+    {
+      "name": "00_System.md",
+      "path": "references/00_System.md"
+    },
+    {
+      "name": "01_Theologie.md",
+      "path": "references/01_Theologie.md"
+    },
+    {
+      "name": "02_Textarbeit.md",
+      "path": "references/02_Textarbeit.md"
+    },
+    {
+      "name": "03_Predigt.md",
+      "path": "references/03_Predigt.md"
+    },
+    {
+      "name": "04_Sprache.md",
+      "path": "references/04_Sprache.md"
+    },
+    {
+      "name": "05_Rhetorik.md",
+      "path": "references/05_Rhetorik.md"
+    },
+    {
+      "name": "06_Liturgie.md",
+      "path": "references/06_Liturgie.md"
+    },
+    {
+      "name": "07_Entscheidungsregeln.md",
+      "path": "references/07_Entscheidungsregeln.md"
+    },
+    {
+      "name": "08_Qualitätssicherung.md",
+      "path": "references/08_Qualitätssicherung.md"
+    },
+    {
+      "name": "INDEX.md",
+      "path": "references/INDEX.md"
+    },
+    {
+      "name": "__bootstrap.md",
+      "path": "references/__bootstrap.md"
+    }
+  ]
+}

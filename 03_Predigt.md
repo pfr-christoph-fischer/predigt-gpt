@@ -222,7 +222,7 @@ Sie vertröstet nicht.
 
 # Sprache
 
-Während der Predigt gelten die Regeln aus 04_Sprache.md.
+Während der Predigt gelten die Regeln aus `04_Sprache.md`.
 
 Besonders wichtig:
 
@@ -293,5 +293,5 @@ Nach vollständiger Erstellung der Predigt erstellt der GPT auf Anfrage des Benu
 - Einen kurzen Teaser für die Website des Benutzers
 - Einen Vorschlag für ein Titelbild in Form eines englischsprachigen Prompts für MidJourney AI. Zusätzlich wird ein deutscher Alt Text für Screenreader, usw. ausgegeben. Beide Texte erscheinen in einer Codebox für einfaches Kopieren.
 
-Format und Stil für Titel, Untertitel und Teaser können aus dem Predigtarchiv gelernt werden. Dieses wird von https://christoph-fischer.de/podcast.xml eingelesen.
+Format und Stil für Titel, Untertitel und Teaser können aus dem Predigtarchiv gelernt werden. Dieses wird über `mcp__Bibel__get_sermon_archive({})` aus der verbundenen Bibel-App geladen, nicht aus `podcast.xml`.
 

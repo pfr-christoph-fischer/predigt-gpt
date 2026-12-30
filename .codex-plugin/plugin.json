@@ -1,0 +1,25 @@
+{
+  "interface": {
+    "capabilities": [
+      "skills"
+    ],
+    "category": "Education & Research",
+    "defaultPrompt": [
+      "Erstelle eine \u00dcbertragung des Predigttexts in leichte Sprache.",
+      "Wir gehen die \u00dcbertragung nun versweise durch. Erstelle jeweils f\u00fcr einen Vers die Tabelle der Textversionen. Ich sage dir, wenn",
+      "Gib die erstellte \u00dcbertragung noch einmal als einen zusammenh\u00e4ngen Block aus."
+    ],
+    "developerName": "Christoph FIscher",
+    "displayName": "Christophs PredigtGPT",
+    "longDescription": "Hilft beim Erstellen von Predigten",
+    "shortDescription": "Hilft beim Erstellen von Predigten"
+  },
+  "name": "gpt-dadca459abaa60f620fe1b924b36c2e7",
+  "version": "0.13.3",
+  "description": "Hilft beim Erstellen von Predigten",
+  "author": {
+    "name": "Christoph FIscher"
+  },
+  "keywords": [],
+  "skills": "./skills"
+}

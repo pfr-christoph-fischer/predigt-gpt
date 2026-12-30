@@ -1,0 +1,4 @@
+interface:
+  default_prompt: Erstelle eine Übertragung des Predigttexts in leichte Sprache.
+  display_name: Christophs PredigtGPT
+  short_description: Hilft beim Erstellen von Predigten
