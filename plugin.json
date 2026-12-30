@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "gpt-dadca459abaa60f620fe1b924b36c2e7",
+  "version": "0.13.3",
+  "description": "Hilft beim Erstellen von Predigten",
+  "author": {
+    "name": "Christoph FIscher"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "skills"
+        ],
+        "category": "Education & Research",
+        "defaultPrompt": [
+          "Erstelle eine Übertragung des Predigttexts in leichte Sprache.",
+          "Wir gehen die Übertragung nun versweise durch. Erstelle jeweils für einen Vers die Tabelle der Textversionen. Ich sage dir, wenn",
+          "Gib die erstellte Übertragung noch einmal als einen zusammenhängen Block aus."
+        ],
+        "developerName": "Christoph FIscher",
+        "displayName": "Christophs PredigtGPT",
+        "longDescription": "Hilft beim Erstellen von Predigten",
+        "shortDescription": "Hilft beim Erstellen von Predigten"
+      }
+    }
+  }
+}

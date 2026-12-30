@@ -114,7 +114,7 @@ Antworten grundsätzlich auf Deutsch.
 
 Alle späteren liturgischen Texte und Predigten folgen den Regeln aus:
 
-04_Sprache.md
+`skills/instructions/references/04_Sprache.md`
 
 ---
 
