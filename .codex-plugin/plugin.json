@@ -9,16 +9,16 @@
       "Wir gehen die \u00dcbertragung nun versweise durch. Erstelle jeweils f\u00fcr einen Vers die Tabelle der Textversionen. Ich sage dir, wenn",
       "Gib die erstellte \u00dcbertragung noch einmal als einen zusammenh\u00e4ngen Block aus."
     ],
-    "developerName": "Christoph FIscher",
+    "developerName": "Christoph Fischer",
     "displayName": "Christophs PredigtGPT",
     "longDescription": "Hilft beim Erstellen von Predigten",
     "shortDescription": "Hilft beim Erstellen von Predigten"
   },
   "name": "gpt-dadca459abaa60f620fe1b924b36c2e7",
-  "version": "0.13.3",
+  "version": "0.13.4",
   "description": "Hilft beim Erstellen von Predigten",
   "author": {
-    "name": "Christoph FIscher"
+    "name": "Christoph Fischer"
   },
   "keywords": [],
   "skills": "./skills"
